@@ -14,7 +14,6 @@
 | `references/05-knowledge-base.md` | 知識庫七層 |
 | `references/06-four-rights-brand6-180.md` | 四大權利、BRAND-6、180 天 |
 | `references/07-service-operating-system.md` | PRO / STAR / DIAMOND 與提案節奏 |
-| `BRANDomination-Skill-v3.0.md` | 上述全部合併成一個 Markdown |
 
 ## 安裝
 
@@ -26,9 +25,6 @@
 
 **Cursor**  
 複製到 `.cursor/skills/brandomination/` 或專案內 `skills/brandomination/`。
-
-**ChatGPT / 其他**  
-先上傳 `SKILL.md`，分析進行到該階段再補 references。不要一次貼上全部長文，以免稀釋主流程。
 
 ## 使用方式
 
